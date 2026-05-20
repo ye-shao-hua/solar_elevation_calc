@@ -1,0 +1,15 @@
+# Build artifacts
+build/
+
+# Executables
+*.exe
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+Desktop.ini
